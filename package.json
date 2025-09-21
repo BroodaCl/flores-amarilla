@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "main": "main.js",
   "scripts": {
+    "start": "node main.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
@@ -18,3 +19,4 @@
   "homepage": "https://github.com/BroodaCl/flores-amarilla#readme",
   "description": ""
 }
+
